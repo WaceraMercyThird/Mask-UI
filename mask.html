@@ -3,68 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      <!-- Link to the Google‑Fonts stylesheet for Roboto -->
-   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
-        rel="stylesheet">
-    <title>Mask</title>
+    <title>CSS style Practice</title>
+    <link rel="icon" href="">
+    <link rel="stylesheet" href="style.css">
 </head>
-<style>
-    body{
-        height: 100vh;
-        margin:0;
-        position: relative;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-    .background{
-        position: absolute;
-        background: url(jess.jpg) center/cover no-repeat;
-        height: 100vh;
-        width: 100%;
-        z-index: -1;
-
-        filter: blur(15px);
-    }
-    .contain{
-        display: flex;
-    }
-    h1{
-        font-family: 'Kanit', sans-serif;
-        color: transparent;
-        /* font-size: 13rem; */
-        line-height: 160px;
-        background: url('https://images.unsplash.com/photo-1667475593964-330be11b4e47?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') center top;
-        background-size: 160%;
-        background-clip: text;
-        -webkit-background-clip: text;
-      
-    }
-    h1:hover{
-        background-size: 160%;
-    }
-    h1>span{
-        display: block;
-    }
-    .first{
-        font-size: 200px;
-    }
-    .second{
-        font-size: 200px;
-    }
-    .third{
-        font-size: 190px;
-    }
-</style>
 <body>
-    <div class="background"></div>
-    <div class="contain">
-        <h1>
-            <span class="first">WA</span>
-            <span class="second">CERA</span>
-            <span class="third">MERCY</span>
-        </h1>
-        <img src="images/profile.png" alt="Profile">
+    <div class="box">
+        <div class="item">Box 1</div>
+        <div class="item">Box 2</div>
+        <div class="item">Box 3</div>
+        <div class="item">Box 4</div>
+        <div class="item">Box 5</div>
+        <div class="item">Box 6</div>
+        <div class="item">Box 7</div>
+        <div class="item">Box 8</div>
+        <div class="item">Box 9</div>
+      
     </div>
+
+    <div class="container">
+        <div class="boxs">step 1</div>
+        <div class="boxs">step 2</div>
+        <div class="boxs">step 3</div>
+        <div class="boxs">step 3</div>
+        <div class="boxs">step 3</div>
+        <div class="boxs">step 3</div>
+    </div>
+<div class="name-mask">MERCY WACERA</div>
+
+<style>
+  .name-mask {
+    font-size: 80px;
+    font-weight: bold;
+    text-transform: uppercase;
+    width: max-content;
+
+    /* Fill text with image */
+    background-image: url('photo.jpg'); /* your image */
+    background-size: cover;
+    background-position: center;
+
+    background-clip: text; /* clip image to text */
+    -webkit-text-fill-color: transparent; /* make text transparent so image shows */
+    
+    /* Optional: add shadow for depth */
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+  }
+</style>
+    
 </body>
 </html>
